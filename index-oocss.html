@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>PerruStyle - OOCSS</title>
+  <link rel="stylesheet" href="css/oocss.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+  <header class="header o-flex">
+    <div class="m-logo">
+      <img src="img/yorkie.png" alt="Logo PerruStyle">
+      <h1>PerruStyle</h1>
+    </div>
+
+    <nav>
+      <a href="#inicio" class="o-button">Inicio</a>
+      <a href="#productos" class="o-button">Productos</a>
+      <a href="#personaliza" class="o-button">Personaliza</a>
+      <a href="#contacto" class="o-button">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="content">
+
+    <section class="hero o-center">
+      <h2>Ropa personalizada para tu mejor amigo</h2>
+      <p>Diseños únicos, cómodos y hechos con amor 🐾</p>
+      <button class="o-button">Ver productos</button>
+    </section>
+
+    <section class="products o-container" id="productos">
+      <h2 class="o-center">Nuestros productos</h2>
+
+      <div class="products-grid">
+        <article class="o-card o-center">
+          <img src="img/Poleron_para_perro.webp" alt="Polerón personalizado" class="o-card__image">
+          <h3>Polerón personalizado</h3>
+          <p><strong>$15.000</strong></p>
+          <button class="o-button">Comprar</button>
+        </article>
+
+        <article class="o-card o-center">
+          <img src="img/camiseta.avif" alt="Polerón personalizado" class="o-card__image">
+          <h3>Camiseta con nombre</h3>
+          <p><strong>$10.000</strong></p>
+          <button class="o-button">Comprar</button>
+        </article>
+
+        <article class="o-card o-center">
+          <img src="img/abrigo.jpg" alt="Polerón personalizado" class="o-card__image">
+          <h3>Abrigo impermeable</h3>
+          <p><strong>$18.000</strong></p>
+          <button class="o-button">Comprar</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="custom o-container o-center" id="personaliza">
+      <h2>Personaliza la ropa de tu perro</h2>
+      <p>Elige talla, color y agrega el nombre de tu mascota.</p>
+    </section>
+
+  </main>
+
+  <footer class="footer o-center" id="contacto">
+    <p>© 2025 PerruStyle | Ropa para perros personalizada</p>
+  </footer>
+<script src="js/main.js"></script>
+</body>
+
+</html>

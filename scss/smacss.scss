@@ -1,0 +1,125 @@
+$primary-color: #d67f69;
+$secondary-color: #fff;
+$text-color: #333;
+$bg-color: #f9f9f9;
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: $text-color;
+  background-color: $bg-color;
+  display: flex;
+  flex-direction: column;
+}
+
+html, body {
+  height: 100%;
+}
+
+.l-main {
+  flex: 1;
+}
+
+
+.l-header {
+  background-color: $primary-color;
+  padding: 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.l-footer {
+  background-color: $primary-color;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+
+.m-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.m-logo img {
+  width: 40px;
+}
+
+.m-nav a {
+  color: white;
+  margin-left: 1rem;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.m-hero {
+  background-color: $secondary-color;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.m-hero h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.m-hero p {
+  margin-bottom: 1.5rem;
+}
+
+.m-button {
+  background-color: $primary-color;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.m-products {
+  padding: 2rem;
+}
+
+.m-products h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.m-products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.m-product-card {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.m-product-card p {
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.m-custom {
+  background-color: $secondary-color;
+  padding: 2rem;
+  text-align: center;
+}
+
+.m-product-card-image {
+  width: 100%;
+  max-width: 180px;
+  height: auto;
+  margin: 0 auto 1rem;
+  display: block;
+}

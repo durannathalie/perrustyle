@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <title>PerruStyle - SMACSS</title>
+  <link rel="stylesheet" href="css/smacss.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+  <header class="l-header">
+    <div class="m-logo">
+      <img src="img/yorkie.png" alt="Logo PerruStyle">
+      <h1>PerruStyle</h1>
+    </div>
+
+    <nav class="m-nav">
+      <a href="#inicio">Inicio</a>
+      <a href="#productos">Productos</a>
+      <a href="#personaliza">Personaliza</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main class="l-main">
+
+    <section class="m-hero" id="inicio">
+      <h2>Ropa personalizada para tu mejor amigo</h2>
+      <p>Diseños únicos, cómodos y hechos con amor 🐾</p>
+      <button class="m-button">Ver productos</button>
+    </section>
+
+    <section class="m-products" id="productos">
+      <h2>Nuestros productos</h2>
+
+      <div class="m-products-grid">
+        <article class="m-product-card">
+          <img src="img/Poleron_para_perro.webp" alt="Polerón personalizado" class="m-product-card-image">
+          <h3>Polerón personalizado</h3>
+          <p>$15.000</p>
+          <button class="m-button">Comprar</button>
+        </article>
+
+        <article class="m-product-card">
+          <img src="img/camiseta.avif" alt="Polerón personalizado" class="m-product-card-image">
+          <h3>Camiseta con nombre</h3>
+          <p>$10.000</p>
+          <button class="m-button">Comprar</button>
+        </article>
+
+        <article class="m-product-card">
+          <img src="img/abrigo.jpg" alt="Polerón personalizado" class="m-product-card-image">
+          <h3>Abrigo impermeable</h3>
+          <p>$18.000</p>
+          <button class="m-button">Comprar</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="m-custom" id="personaliza">
+      <h2>Personaliza la ropa de tu perro</h2>
+      <p>Elige talla, color y agrega el nombre de tu mascota.</p>
+    </section>
+
+  </main>
+
+  <footer class="l-footer" id="contacto">
+    <p>© 2025 PerruStyle | Ropa para perros personalizada</p>
+  </footer>
+<script src="js/main.js"></script>
+</body>
+
+</html>
